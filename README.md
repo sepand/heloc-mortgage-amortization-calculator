@@ -2,6 +2,8 @@
 
 A standalone HTML, CSS, and JavaScript calculator focused on HELOC-style amortization with variable rates.
 
+URL to access the calculator: https://sepand.github.io/heloc-calculator/index.html
+
 ## Features
 
 - Input original mortgage principal, start date, term, and billing cycle day count.
